@@ -3,6 +3,11 @@
 Main entry point for running the Kaggle MCP Server as a module.
 """
 
-if __name__ == "__main__":
-    from .server import mcp
+from .server import mcp
+
+def run():
+    """Run the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    run()
